@@ -1,0 +1,6 @@
+
+{
+  "name": "NutriLens AI",
+  "description": "A professional-grade meal calorie tracker and nutrition coach using computer vision to log meals, analyze ingredients, and provide personalized fitness guidance.",
+  "requestFramePermissions": ["camera"]
+}
